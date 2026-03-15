@@ -1,0 +1,1 @@
+This is to import my resume into yaml and use AI to tailor my resume for specific jobs
